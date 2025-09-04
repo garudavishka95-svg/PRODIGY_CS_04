@@ -51,3 +51,8 @@ python imgcrypt.py decrypt -i demo_encrypted.png -o demo_decrypted.png -p "mysec
 
 ## License
 MIT
+
+Intern Details
+Avishka Garud
+Cybersecurity Intern @ Prodigy InfoTech
+#Task4
